@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# Blender: резервные копии и новые локальные рендеры
+*.blend[0-9]*
+blender_output/
+# IDE, системные файлы и локальные секреты
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log

@@ -1,0 +1,7 @@
+# Проверенное окружение: Python 3.13.5
+numpy==2.3.5
+opencv-python==4.13.0.92
+scipy==1.17.0
+scikit-image==0.26.0
+Pillow==12.3.0
+matplotlib==3.10.8
